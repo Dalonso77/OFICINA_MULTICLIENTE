@@ -1,0 +1,16 @@
+Nivel de sonido por programa, medido por Windows el 24/12/2026
+
+Playlist público de prueba:
+27544 SnippingTool: nivel mas alto 0,000, lecturas con sonido 0
+31684 chrome (PRUEBA DE LA RADIO): nivel mas alto 0,118, lecturas con sonido 48
+17236 claude: nivel mas alto 0,510, lecturas con sonido 10
+0 Idle: nivel mas alto 0,000, lecturas con sonido 0
+13468 brave: nivel mas alto 0,144, lecturas con sonido 153
+
+Playlist que eligió Diego:
+27544 SnippingTool: nivel mas alto 0,000, lecturas con sonido 0
+8920 chrome (PRUEBA DE LA RADIO): nivel mas alto 0,298, lecturas con sonido 36
+23120 chrome: nivel mas alto 0,418, lecturas con sonido 147
+17236 claude: nivel mas alto 0,612, lecturas con sonido 90
+0 Idle: nivel mas alto 0,324, lecturas con sonido 11
+OFICINA_NLURIN idéntica, comparada archivo por archivo el 24/12/2026 20:27

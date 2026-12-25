@@ -1,0 +1,194 @@
+{
+  "id": "nlurin",
+  "nombre": "NLURIN",
+  "proyecto": "Proyecto inmobiliario NLURIN",
+  "logo": true,
+  "puerto": 4849,
+  "responsable": "Coordinador",
+  "carpeta": "D:\\Usuario\\Escritorio\\PROYECTOS CLAUDE\\CLAUDE CODE\\NLURIN",
+  "archivoOrdenes": "D:\\Usuario\\Escritorio\\PROYECTOS CLAUDE\\CLAUDE CODE\\NLURIN\\coordinacion\\ORDENES.md",
+  "sesiones": [
+    {
+      "area": "marketing",
+      "nombre": "MARCA",
+      "nombresDeSesion": [
+        "MARCA NLURIN"
+      ],
+      "carpeta": "D:\\Usuario\\Escritorio\\PROYECTOS CLAUDE\\CLAUDE CODE\\NLURIN"
+    },
+    {
+      "area": "ingenieria",
+      "nombre": "CRM",
+      "nombresDeSesion": [
+        "CRM NLURIN"
+      ],
+      "carpeta": "D:\\Usuario\\Escritorio\\PROYECTOS CLAUDE\\CLAUDE CODE\\NLURIN"
+    },
+    {
+      "area": "operaciones",
+      "nombre": "AURA",
+      "nombresDeSesion": [
+        "AURA agente de ventas WhatsApp"
+      ],
+      "carpeta": "D:\\Usuario\\Escritorio\\PROYECTOS CLAUDE\\CLAUDE CODE\\NLURIN\\.claude\\worktrees\\arm-whatsapp-4bbb81"
+    }
+  ],
+  "areas": [
+    "producto",
+    "ingenieria",
+    "marketing",
+    "operaciones",
+    "gobierno"
+  ],
+  "servicios": [
+    {
+      "nombre": "Soluciones digitales",
+      "area": "ingenieria"
+    },
+    {
+      "nombre": "Marketing",
+      "area": "marketing"
+    },
+    {
+      "nombre": "Comercialización",
+      "area": "operaciones"
+    }
+  ],
+  "recursos": [
+    {
+      "nombre": "CRM",
+      "area": "ingenieria"
+    },
+    {
+      "nombre": "Plano",
+      "area": "producto"
+    },
+    {
+      "nombre": "Inventario de lotes",
+      "area": "producto"
+    },
+    {
+      "nombre": "Campañas",
+      "area": "marketing"
+    }
+  ],
+  "empresaVeTareas": true,
+  "tareas": {
+    "17": {
+      "nombre": "Líderes, data y clientes de Aura",
+      "area": "ingenieria",
+      "con": "operaciones",
+      "tipo": "tarea"
+    },
+    "7": {
+      "nombre": "Entregables del lanzamiento",
+      "area": "producto",
+      "tipo": "tarea"
+    },
+    "4": {
+      "nombre": "Aura: filtro de contactos",
+      "area": "operaciones",
+      "tipo": "tarea"
+    },
+    "6": {
+      "nombre": "Rediseño visual del CRM",
+      "area": "ingenieria",
+      "tipo": "tarea"
+    },
+    "8": {
+      "nombre": "Correcciones de seguridad del CRM",
+      "area": "ingenieria",
+      "tipo": "tarea"
+    },
+    "9": {
+      "nombre": "CRM en dólares",
+      "area": "ingenieria",
+      "tipo": "tarea"
+    },
+    "5": {
+      "nombre": "Agenda del asesor",
+      "area": "ingenieria",
+      "tipo": "tarea"
+    },
+    "2": {
+      "nombre": "Ordenar las fuentes del proyecto",
+      "area": "producto",
+      "tipo": "tarea"
+    },
+    "14": {
+      "nombre": "Inventario de entregables",
+      "area": "gobierno",
+      "tipo": "tarea"
+    },
+    "10": {
+      "nombre": "Página web (landing)",
+      "area": "marketing",
+      "tipo": "entregable"
+    },
+    "12": {
+      "nombre": "Brochure",
+      "area": "marketing",
+      "tipo": "entregable"
+    },
+    "11": {
+      "nombre": "Videos de pauta digital",
+      "area": "marketing",
+      "tipo": "entregable"
+    },
+    "13": {
+      "nombre": "Teaser de marca",
+      "area": "marketing",
+      "tipo": "entregable"
+    },
+    "1": {
+      "nombre": "Observaciones de una auditoría del CRM",
+      "area": "ingenieria",
+      "tipo": "tarea"
+    },
+    "3": {
+      "nombre": "Actualizar condiciones del brochure",
+      "area": "marketing",
+      "tipo": "tarea"
+    }
+  },
+  "recorrido": {
+    "pedido": "Mejorar el brochure",
+    "servicio": "Marketing",
+    "responsable": "Agente MARCA",
+    "pasos": [
+      [
+        "Diego",
+        "Pide el cambio dentro del espacio de NLURIN."
+      ],
+      [
+        "Coordinador",
+        "Abre la tarea, aclara qué se espera y la asigna."
+      ],
+      [
+        "Custodio del plano",
+        "Confirma cuál es el plano y el inventario oficial. Puesto por crear: hoy no lo hace nadie propio."
+      ],
+      [
+        "MARCA",
+        "Reparte: el director creativo define textos y estilo; el productor visual hace las imágenes."
+      ],
+      [
+        "Revisores",
+        "Comparan con las palabras de Diego y buscan promesas indebidas. Si falla, vuelve a MARCA."
+      ],
+      [
+        "Codex",
+        "Da el control final a la entrega."
+      ],
+      [
+        "Diego",
+        "Ve la pieza terminada y dice «Confirmo» o qué cambiar."
+      ],
+      [
+        "Coordinador",
+        "Guarda la versión aprobada y avisa a las áreas que la usan."
+      ]
+    ],
+    "nota": "Si el pedido es del CRM, cambia el centro: Producto define qué debe hacer, Ingeniería lo construye en la base de pruebas y el probador lo revisa."
+  }
+}

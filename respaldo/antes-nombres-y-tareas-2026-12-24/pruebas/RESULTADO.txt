@@ -1,0 +1,94 @@
+TOTAL: 68 pasan, 0 fallan (24/12/2026, 8:33:27 p. m.)
+
+aislamiento.test.mjs
+✔ cliente-a: «mejorar el brochure» abre solo el suyo (909.9701ms)
+✔ cliente-a: el estado sale de su propia sesión, aunque los agentes se llamen igual (10.7447ms)
+✔ cliente-a: su logo también pide clave (24.8163ms)
+✔ cliente-a: no puede pedir nada de cliente-b (90.4885ms)
+✔ cliente-a: sin dinero, sin cartera y sin áreas internas de la empresa (5.1938ms)
+✔ cliente-b: «mejorar el brochure» abre solo el suyo (8.898ms)
+✔ cliente-b: el estado sale de su propia sesión, aunque los agentes se llamen igual (32.7612ms)
+✔ cliente-b: su logo también pide clave (34.8895ms)
+✔ cliente-b: no puede pedir nada de cliente-a (66.6051ms)
+✔ cliente-b: sin dinero, sin cartera y sin áreas internas de la empresa (7.0538ms)
+✔ la empresa recibe la tarjeta del cliente, estados, cantidades y horas; ningún texto de trabajo (24.0443ms)
+✔ un resumen manipulado no mete texto en la empresa (5.298ms)
+✔ un resumen viejo no se usa: la oficina dirá «sin datos» (6.5454ms)
+✔ un acceso directo hacia la carpeta del otro cliente se rechaza (6.3356ms)
+✔ una ficha mal hecha no abre: carpeta ajena, puerto repetido o nombre raro (58.6518ms)
+✔ solo la empresa puede mostrar la sala de un cliente en un marco (70.4798ms)
+✔ una página de internet no puede leer la oficina (11.5917ms)
+✔ las frases no quedan en registros, resúmenes, copias ni claves (133.7422ms)
+ℹ tests 18
+ℹ pass 18
+ℹ fail 0
+
+conversa.test.mjs
+✔ solo contesta quien existe y tiene su sesión abierta (12.25ms)
+✔ el pedido lleva estados reales y ningún texto de trabajo ni dinero (70.2377ms)
+✔ de vuelta solo pasan avatares reales, hasta tres, y ninguna cifra inventada (6.8419ms)
+✔ no pasa un avance o una tarea inventada; sí lo que la oficina sabe (1.2825ms)
+✔ los mensajes esperan su turno, y si Claude no sirve se dice claro (8.7138ms)
+✔ no usa claves de API ni la sesión de otro agente (0.806ms)
+✔ Claude contesta sin herramientas y sin guardar la conversación (67.5769ms)
+ℹ tests 7
+ℹ pass 7
+ℹ fail 0
+
+estado.test.mjs
+✔ desconectado: sin sesión abierta (23.7585ms)
+✔ esperando: la pregunta del cierre es la frase (0.7318ms)
+✔ esperando: varias preguntas se cuentan con su tema (0.6813ms)
+✔ esperando: también sin signo de pregunta (0.8775ms)
+✔ no confunde esperar al revisor, citas ni títulos con esperar a Dalonso (22.4917ms)
+✔ esperando: permiso y pregunta con botones (3.7584ms)
+✔ trabajando y libre con trabajo seguro (4.7782ms)
+✔ quieta: libre, o trabajando si su equipo sigue (0.6156ms)
+✔ una respuesta de Dalonso borra la pregunta anterior; un aviso automático no (1.2065ms)
+✔ subagentes activos y terminados (0.5108ms)
+✔ las copias «fork» no se confunden con el agente (17.9789ms)
+✔ órdenes y claves ocultas (1.1915ms)
+✔ los caminos existen y no atraviesan muebles, con 5 y con 8 áreas (10085.002ms)
+✔ reconoce los mensajes del coordinador en la nube y no los de otros agentes ni textos copiados (2.2704ms)
+✔ el chat muestra a Dalonso y al agente, sin otros agentes, avisos ni claves (2.5684ms)
+✔ Dalonso puede llegar a todas las salas y al espacio común (177.7884ms)
+✔ Dalonso nunca tapa el tablero de la pared al caminar por su oficina (423.1463ms)
+✔ nadie tapa el logo del centro al caminar (1130.2036ms)
+✔ el tablero cuenta los días por calendario (1.6724ms)
+✔ las preguntas salen una por una, con sus opciones y sin las citadas (2.4806ms)
+✔ el panel sabe qué respondió Dalonso, el avance y qué archivos se pueden ver (41.7046ms)
+✔ el tablero del lanzamiento repite lo que dice ORDENES.md (2.5455ms)
+✔ a la sala de directorio se llega desde todas las salas sin atravesar nada (370.9844ms)
+✔ un jefe acude a otra área solo si le mandó un mensaje hace poco (0.7958ms)
+✔ en la oficina contesta quien está cerca y con sentido (8.998ms)
+✔ al tocar el suelo, el avatar llega sin pisar muebles ni paredes (empresa) (699.1331ms)
+✔ al tocar el suelo, el avatar llega sin pisar muebles ni paredes (nlurin) (383.0637ms)
+✔ las descripciones en inglés se cuentan en español (1.1777ms)
+✔ los globos que coinciden se apilan sin taparse (0.5718ms)
+ℹ tests 29
+ℹ pass 29
+ℹ fail 0
+
+organigrama.test.mjs
+✔ las áreas, los agentes y los tipos son los de la base confirmada (17.8667ms)
+✔ sin líderes de venta, y sin dinero en lo que llega a un cliente (3.2785ms)
+✔ el espacio de NLURIN no recibe textos, dinero, rutas ni áreas internas (7.7242ms)
+✔ una orden en curso que espera algo de Diego sale entre sus decisiones (1.0198ms)
+✔ sin señal real dice «sin datos»; nada se inventa (3.1016ms)
+✔ las oficinas caben sin que las salas se encimen, y se puede caminar (1858.3998ms)
+✔ NLURIN es una sala dentro de la oficina, en la zona de marcas, con su propio pasadizo (468.3095ms)
+✔ de cada cliente, la sala recibe solo la tarjeta y estados; un cliente no recibe la cartera (2.4123ms)
+✔ quien no tiene tarea registrada nunca dice que está trabajando (18.1064ms)
+✔ diseño nuevo: tres zonas separadas, nada se encima y se llega caminando a todo (474.489ms)
+✔ los subagentes que se muestran como creados tienen su guía, y los dos de Producto solo leen (21.6216ms)
+ℹ tests 11
+ℹ pass 11
+ℹ fail 0
+
+radio.test.mjs
+✔ acepta los enlaces de playlist y de video que da YouTube (9.5262ms)
+✔ lo que no sirve se explica con palabras claras (0.9409ms)
+✔ YouTube solo se carga en la página de la radio, y esa página no tiene claves (52.4905ms)
+ℹ tests 3
+ℹ pass 3
+ℹ fail 0

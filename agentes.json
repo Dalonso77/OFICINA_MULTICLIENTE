@@ -1,0 +1,3 @@
+{
+  "nota": "Ya no se usa. Lo general está en organigrama.json y empresa.json; lo de cada cliente, en clientes/<cliente>/ficha.json."
+}

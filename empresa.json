@@ -1,0 +1,191 @@
+{
+  "nombre": "EMPRESA",
+  "dinero": [
+    "Costo",
+    "Comisión",
+    "Ganancia"
+  ],
+  "ejemplos": [
+    {
+      "nombre": "Cliente B",
+      "servicio": "Software",
+      "area": "Ingeniería"
+    },
+    {
+      "nombre": "Cliente C",
+      "servicio": "Marketing",
+      "area": "Marketing y Creatividad"
+    }
+  ],
+  "comoTrabajamos": {
+    "lema": "La empresa presta el servicio y cada cliente tiene su espacio.",
+    "empresas": [
+      {
+        "nombre": "Accenture",
+        "vision": "Un solo frente para el cliente, con todas las especialidades detrás.",
+        "ideas": [
+          {
+            "idea": "Reunir todas las especialidades en una sola unidad",
+            "aqui": "Cinco áreas trabajan para NLURIN dentro de un solo espacio.",
+            "estado": "aplicado",
+            "prueba": "Fuente leída",
+            "url": "https://www.accenture.com/en/about/reinvention-services"
+          },
+          {
+            "idea": "Cada dato del cliente, solo para quien lo necesita",
+            "aqui": "Cada cliente tiene su propia oficina y clave. La empresa recibe solo un resumen sin textos.",
+            "estado": "en parte",
+            "falta": "Cuentas de Windows separadas.",
+            "prueba": "Fuente leída",
+            "url": "https://www.accenture.com/us-en/support/legal/client-data-safeguards"
+          },
+          {
+            "idea": "Un cargo que responde por la cuenta del cliente",
+            "aqui": "El Coordinador responde por NLURIN. Que sea uno solo es decisión de nuestra base; el aviso no lo dice.",
+            "estado": "aplicado",
+            "prueba": "Fuente leída",
+            "url": "https://www.accenture.com/nl-en/careers/jobdetails?id=R00355834_en"
+          }
+        ]
+      },
+      {
+        "nombre": "Globant",
+        "vision": "Equipos pequeños por especialidad, con agentes de IA y expertos que supervisan.",
+        "ideas": [
+          {
+            "idea": "Agentes de IA con supervisión",
+            "aqui": "Cada agente reparte a sus subagentes; Calidad revisa y Diego decide.",
+            "estado": "aplicado",
+            "prueba": "Solo se leyó el resumen del buscador",
+            "url": "https://www.globant.com/ai-pods"
+          },
+          {
+            "idea": "Capacidad según lo que se necesita",
+            "aqui": "Un cliente abre solo las áreas del servicio que recibe.",
+            "estado": "en parte",
+            "prueba": "Solo se leyó el resumen del buscador",
+            "url": "https://www.globant.com/news/globant-introduces-ai-pods-model",
+            "falta": "Verlo con un cliente real de un solo servicio. Hoy se probó con clientes ficticios."
+          }
+        ]
+      },
+      {
+        "nombre": "BCP",
+        "vision": "Equipos por resultado y grupos de especialistas, avanzando por pasos.",
+        "ideas": [
+          {
+            "idea": "Equipos por resultado y grupos por especialidad",
+            "aqui": "El espacio del cliente es el equipo por resultado. Las áreas de la empresa son los grupos de especialistas.",
+            "estado": "aplicado",
+            "prueba": "Solo se leyó el resumen del buscador",
+            "url": "https://www.computerweekly.com/es/podcast/Calidad-y-velocidad-claves-en-la-transformacion-de-las-empresas-bancarias"
+          },
+          {
+            "idea": "Cambiar por pasos, no todo de golpe",
+            "aqui": "Primero se prueba con dos clientes ficticios; lo real va un cambio a la vez.",
+            "estado": "en parte",
+            "prueba": "Solo se leyó el resumen del buscador",
+            "url": "https://www.computerweekly.com/es/podcast/Calidad-y-velocidad-claves-en-la-transformacion-de-las-empresas-bancarias",
+            "falta": "Los pasos con datos reales, uno por uno."
+          },
+          {
+            "idea": "Un auditor aparte de quien hace el trabajo",
+            "aqui": "Claude revisa primero y Codex, que solo lee, da el control final.",
+            "estado": "aplicado",
+            "prueba": "Puesto citado en la base confirmada",
+            "url": "https://www.getonbrd.com/jobs/data-science-analytics/auditor-bcp-lima"
+          }
+        ]
+      }
+    ],
+    "regla": "Compartimos capacidades, nunca contexto privado",
+    "compartido": [
+      "Ficha del puesto",
+      "Skills",
+      "Método",
+      "Plantillas sin datos"
+    ],
+    "propio": [
+      "Sesión",
+      "Memoria",
+      "Archivos",
+      "Claves",
+      "Permisos"
+    ],
+    "separacion": [
+      [
+        "Cada oficina entrega solo lo suyo, desde el servidor",
+        "hecho"
+      ],
+      [
+        "Clave propia por oficina",
+        "hecho"
+      ],
+      [
+        "La empresa ve la tarjeta del cliente, estados, cantidades y horas y, si su ficha lo permite, el nombre corto de sus tareas; ningún texto de órdenes ni conversaciones",
+        "hecho"
+      ],
+      [
+        "Prueba con dos clientes ficticios",
+        "hecho"
+      ],
+      [
+        "Cuenta de Windows y carpetas cerradas por cliente",
+        "por aprobar"
+      ],
+      [
+        "Base de datos y claves propias por cliente",
+        "por aprobar"
+      ],
+      [
+        "Codex y Coordinador con memoria aparte por cliente",
+        "por aprobar"
+      ]
+    ],
+    "equipos": [
+      [
+        "Integral",
+        "Como NLURIN u otra inmobiliaria",
+        4,
+        12,
+        "Nada"
+      ],
+      [
+        "Solo solución digital",
+        "Por ejemplo, un colegio",
+        2,
+        5,
+        "Marketing y ventas"
+      ],
+      [
+        "Solo marketing y ventas",
+        "Ya tiene su sistema",
+        3,
+        10,
+        "Ingeniería"
+      ]
+    ],
+    "porDefinir": [
+      "Quién será el administrativo de ventas",
+      "Si los asesores son de la empresa o de cada cliente",
+      "De quién es lo construido para NLURIN",
+      "El nombre de la empresa"
+    ]
+  },
+  "secciones": [
+    {
+      "id": "comercializar",
+      "nombre": "Marcas para comercializar",
+      "arco": "COMERCIALIZAR",
+      "clientes": [
+        "nlurin"
+      ]
+    },
+    {
+      "id": "software",
+      "nombre": "Marcas de desarrollo de software",
+      "arco": "SOFTWARE",
+      "clientes": []
+    }
+  ]
+}

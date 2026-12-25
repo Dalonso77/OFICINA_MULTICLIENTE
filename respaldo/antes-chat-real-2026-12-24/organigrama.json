@@ -1,0 +1,659 @@
+{
+  "puerto": 4848,
+  "tipos": {
+    "S": {
+      "nombre": "Subagente",
+      "explica": "Existe y trabaja cuando un agente lo llama."
+    },
+    "C": {
+      "nombre": "Cubierto por otro",
+      "explica": "No tiene a nadie propio: otro hace ese trabajo."
+    },
+    "P": {
+      "nombre": "Persona",
+      "explica": "Lo hace una persona, no un agente."
+    },
+    "X": {
+      "nombre": "Por crear",
+      "explica": "Puesto vacío: todavía no existe."
+    }
+  },
+  "dueno": {
+    "nombre": "Diego",
+    "rol": "Dirección General",
+    "camisa": "#1d1e22",
+    "aspecto": {
+      "peinado": "corto"
+    }
+  },
+  "direccion": {
+    "id": "direccion",
+    "nombre": "Dirección General",
+    "corto": "Dirección",
+    "color": "#e9bd62",
+    "persona": "Diego",
+    "funcion": "Decide, aprueba y da el sí final en todas las áreas."
+  },
+  "decide": [
+    {
+      "quien": "El agente avanza solo",
+      "que": [
+        "Borradores y pruebas",
+        "Correcciones que se pueden deshacer",
+        "Repartir el trabajo entre subagentes"
+      ]
+    },
+    {
+      "quien": "Necesita pasar por Calidad",
+      "que": [
+        "Toda entrega terminada",
+        "Textos e imágenes que verá un comprador",
+        "Cambios del CRM, antes de llegar a Diego"
+      ]
+    },
+    {
+      "quien": "Solo Diego, con «Confirmo»",
+      "que": [
+        "Publicar, gastar o vincular cuentas",
+        "Precios, condiciones y estrategia",
+        "Datos reales y borrados definitivos"
+      ],
+      "diego": true
+    }
+  ],
+  "areas": [
+    {
+      "id": "producto",
+      "numero": 1,
+      "nombre": "Producto y Proyectos",
+      "corto": "Producto",
+      "color": "#35c2a5",
+      "agente": {
+        "clase": "coordinador",
+        "nombre": "Coordinador",
+        "funcion": "Recibe los pedidos de Diego, los ordena y los reparte entre las áreas.",
+        "nota": "Trabaja fuera de esta laptop: su estado no se puede leer.",
+        "rol": "Responsable del cliente",
+        "porque": "El cliente tiene una sola voz.",
+        "referencia": {
+          "texto": "Client Account Lead, Accenture",
+          "url": "https://www.accenture.com/nl-en/careers/jobdetails?id=R00355834_en"
+        }
+      },
+      "puestos": [
+        {
+          "id": "analista",
+          "nombre": "Analista de negocio",
+          "corto": "Analista",
+          "tipo": "C",
+          "cubre": "Coordinador",
+          "funcion": "Convierte cada necesidad en un pedido claro para las áreas.",
+          "porque": "Sin esto se construye algo que nadie usa.",
+          "referencia": {
+            "texto": "Business Analyst, Globant",
+            "url": "https://career.globant.com/job/BusinessAnalyst/78983"
+          }
+        },
+        {
+          "id": "custodio",
+          "nombre": "Custodio de plano e inventario",
+          "corto": "Plano e inventario",
+          "tipo": "S",
+          "subagente": "custodio-plano-inventario",
+          "funcion": "Compara plano, inventario, CRM y piezas, y avisa si un lote no coincide. Solo lee.",
+          "porque": "Un número mal puesto vende un lote que no existe.",
+          "referencia": {
+            "texto": "Inferencia: no se encontró un puesto real que citar."
+          }
+        },
+        {
+          "id": "lanzamiento",
+          "nombre": "Control de lanzamiento",
+          "corto": "Lanzamiento",
+          "tipo": "S",
+          "subagente": "control-lanzamiento",
+          "funcion": "Dice qué falta para el lanzamiento, quién lo tiene y qué espera de Diego. Solo lee.",
+          "porque": "Lo que nadie revisa se descubre el último día.",
+          "referencia": {
+            "texto": "Inferencia: no se encontró un puesto real que citar."
+          }
+        },
+        {
+          "id": "visual",
+          "nombre": "Productor visual",
+          "corto": "Visual",
+          "tipo": "S",
+          "subagente": "productor-visual",
+          "funcion": "Hace renders, fotomontajes y láminas.",
+          "porque": "El terreno se vende antes de estar terminado.",
+          "referencia": {
+            "texto": "Senior 3D Artist, Globant",
+            "url": "https://career.globant.com/job/senior-3d-artist-(anywhere)/67184"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ingenieria",
+      "numero": 2,
+      "nombre": "Ingeniería, Data e IA",
+      "corto": "Ingeniería",
+      "color": "#4a97f2",
+      "agente": {
+        "clase": "sesion",
+        "nombre": "CRM",
+        "funcion": "Construye y mantiene el CRM y su base de datos.",
+        "aspecto": {
+          "piel": "#c68a63",
+          "pelo": "#1f1c22",
+          "peinado": "corto",
+          "accesorio": "lentes"
+        },
+        "rol": "Líder técnico",
+        "porque": "Evita que cada parte se programe distinto.",
+        "referencia": {
+          "texto": "Chapter Lead Backend, BCP",
+          "url": "https://empleate.upn.edu.pe/trabajar-en-banco-de-credito-del-peru-bcp/trabajos/chapter-lead-backend-java-banco-de-credito-del-peru-lima/797835"
+        }
+      },
+      "puestos": [
+        {
+          "id": "programador",
+          "nombre": "Programador y base de datos",
+          "corto": "Programador",
+          "tipo": "C",
+          "cubre": "CRM",
+          "funcion": "Programa el sistema y cuida la base de datos.",
+          "porque": "Es el sistema que usa todo el equipo.",
+          "referencia": {
+            "texto": "Business Architect, Accenture",
+            "url": "https://www.accenture.com/us-en/careers/jobdetails?id=ATCI-5266266-S1931388_en"
+          }
+        },
+        {
+          "id": "pantallas",
+          "nombre": "Diseñador de pantallas",
+          "corto": "Pantallas",
+          "tipo": "S",
+          "subagente": "disenador-nlurin",
+          "funcion": "Diseña y ajusta las pantallas del CRM.",
+          "porque": "Si es difícil, el asesor vuelve al Excel.",
+          "referencia": {
+            "texto": "UX Designer, BCP",
+            "url": "https://www.getonbrd.com/jobs/design-ux/ux-designer-bcp-lima"
+          }
+        },
+        {
+          "id": "movil",
+          "nombre": "Desarrollador móvil",
+          "corto": "Móvil",
+          "tipo": "S",
+          "subagente": "desarrollador-movil",
+          "funcion": "Hace que el CRM se use bien en el celular.",
+          "porque": "El asesor trabaja en el terreno, no en una oficina.",
+          "referencia": {
+            "texto": "Inferencia: no se encontró un puesto real que citar."
+          }
+        },
+        {
+          "id": "datos",
+          "nombre": "Datos y reportes",
+          "corto": "Reportes",
+          "tipo": "C",
+          "cubre": "CRM",
+          "funcion": "Muestra de dónde llega cada interesado y en qué queda.",
+          "porque": "Permite saber qué anuncio vende.",
+          "referencia": {
+            "texto": "Data Engineer, Globant",
+            "url": "https://career.globant.com/job/data-engineer/77752"
+          }
+        },
+        {
+          "id": "soporte",
+          "nombre": "Soporte",
+          "corto": "Soporte",
+          "tipo": "C",
+          "cubre": "CRM",
+          "funcion": "Corrige fallas después de la entrega.",
+          "porque": "El servicio sigue cuando ya está en uso.",
+          "referencia": {
+            "texto": "Application Support Engineer, Accenture (solo se leyó el título)",
+            "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Application-Support-Engineer_ATCI-5745184-S2067795-1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "numero": 3,
+      "nombre": "Marketing y Creatividad",
+      "corto": "Marketing",
+      "color": "#f0745c",
+      "agente": {
+        "clase": "sesion",
+        "nombre": "MARCA",
+        "funcion": "Cuida la marca y ordena las piezas que salen al público.",
+        "aspecto": {
+          "piel": "#e0ac86",
+          "pelo": "#3a2a26",
+          "peinado": "ondas",
+          "accesorio": "lapiz"
+        },
+        "rol": "Jefe de marketing",
+        "porque": "Que todo diga lo mismo y salga a tiempo.",
+        "referencia": {
+          "texto": "Digital Marketing Project Manager, Globant",
+          "url": "https://career.globant.com/job/digital-marketing-project-manager/75679"
+        }
+      },
+      "puestos": [
+        {
+          "id": "creativo",
+          "nombre": "Director creativo",
+          "corto": "Creativo",
+          "tipo": "S",
+          "subagente": "director-creativo-inmobiliario",
+          "funcion": "Define el concepto y los mensajes de cada pieza.",
+          "porque": "Diferencia a la marca de las demás.",
+          "referencia": {
+            "texto": "Inferencia: no se encontró un puesto real que citar."
+          }
+        },
+        {
+          "id": "redactor",
+          "nombre": "Redactor",
+          "corto": "Redactor",
+          "tipo": "C",
+          "cubre": "Director creativo",
+          "funcion": "Escribe los textos de las piezas.",
+          "porque": "Una promesa mal escrita es un problema legal.",
+          "referencia": {
+            "texto": "Inferencia: no se encontró un puesto real que citar."
+          }
+        },
+        {
+          "id": "web",
+          "nombre": "Diseñador web",
+          "corto": "Web",
+          "tipo": "S",
+          "subagente": "disenador-web",
+          "funcion": "Diseña y programa la página web.",
+          "porque": "Ahí el anuncio se vuelve contacto.",
+          "referencia": {
+            "texto": "Inferencia: no se encontró un puesto real que citar."
+          }
+        },
+        {
+          "id": "video",
+          "nombre": "Editor de video",
+          "corto": "Video",
+          "tipo": "S",
+          "subagente": "editor-video",
+          "funcion": "Arma los videos y anuncios.",
+          "porque": "Es lo primero que ve el comprador.",
+          "referencia": {
+            "texto": "Senior Motion Designer, Globant",
+            "url": "https://career.globant.com/job/Copenhagen-Senior-Motion-Designer-Cope-2200/579679817"
+          }
+        },
+        {
+          "id": "pauta",
+          "nombre": "Pauta digital",
+          "corto": "Pauta",
+          "tipo": "X",
+          "funcion": "Manejará los anuncios en redes.",
+          "porque": "Diego aprueba el gasto; este puesto cuida que rinda.",
+          "referencia": {
+            "texto": "Paid Media, Globant",
+            "url": "https://career.globant.com/job/Madrid-Paid-Media-ES-Madr/584412417"
+          }
+        }
+      ]
+    },
+    {
+      "id": "operaciones",
+      "numero": 4,
+      "nombre": "Operaciones Comerciales",
+      "corto": "Operaciones",
+      "color": "#ab82f2",
+      "agente": {
+        "clase": "sesion",
+        "nombre": "AURA",
+        "funcion": "Prepara la atención por WhatsApp.",
+        "aviso": "Apagada para clientes",
+        "aspecto": {
+          "piel": "#f0c5a3",
+          "pelo": "#6b3f2a",
+          "peinado": "recogido",
+          "accesorio": "audifonos"
+        },
+        "rol": "Jefe de operaciones",
+        "referencia": {
+          "texto": "Sin referencia en la base."
+        }
+      },
+      "puestos": [
+        {
+          "id": "whatsapp",
+          "nombre": "Atención por WhatsApp",
+          "corto": "WhatsApp",
+          "tipo": "S",
+          "subagente": "asesor-ventas-ia",
+          "funcion": "Escribe y revisa las respuestas que dará AURA.",
+          "nota": "Apagada para clientes: todavía no atiende a clientes.",
+          "porque": "Nadie espera respuesta de noche o en domingo.",
+          "referencia": {
+            "texto": "Asesor de Contacto Digital, BCP",
+            "url": "https://empleate.upn.edu.pe/trabajar-en-banco-de-credito-del-peru-bcp/trabajos/asesor-a-contacto-digital-bcp-lima/682486"
+          }
+        },
+        {
+          "id": "agenda",
+          "nombre": "Agenda y seguimiento",
+          "corto": "Agenda",
+          "tipo": "C",
+          "cubre": "AURA",
+          "funcion": "Ordena las citas y recuerda a quién volver a contactar.",
+          "porque": "Los interesados se enfrían sin seguimiento.",
+          "referencia": {
+            "texto": "Inside Sales, Accenture",
+            "url": "https://www.accenture.com/us-en/careers/jobdetails?id=AIOC-S458194_en"
+          }
+        },
+        {
+          "id": "asesor",
+          "nombre": "Asesor de ventas",
+          "corto": "Asesor",
+          "tipo": "P",
+          "funcion": "Acompaña al cliente, visita el proyecto y explica las condiciones.",
+          "porque": "Comprar un lote se decide con una persona.",
+          "referencia": {
+            "texto": "Avisos de inmobiliarias peruanas (la página es de jefe de ventas: referencia aproximada)",
+            "url": "https://pe.jooble.org/trabajo-jefe-de-ventas-inmobiliaria"
+          }
+        },
+        {
+          "id": "administrativo",
+          "nombre": "Administrativo de ventas",
+          "corto": "Administrativo",
+          "tipo": "P",
+          "funcion": "Revisa los documentos y registra la venta.",
+          "porque": "Quien vende no se aprueba solo.",
+          "referencia": {
+            "texto": "Avisos de inmobiliarias peruanas (la página es de jefe de ventas: referencia aproximada)",
+            "url": "https://pe.jooble.org/trabajo-jefe-de-ventas-inmobiliaria"
+          }
+        },
+        {
+          "id": "posventa",
+          "nombre": "Posventa y cobranza",
+          "corto": "Posventa",
+          "tipo": "C",
+          "cubre": "Administrativo de ventas",
+          "funcion": "Acompaña al cliente después de la venta y sigue sus cuotas.",
+          "porque": "La relación sigue mientras el cliente paga.",
+          "referencia": {
+            "texto": "Avisos de inmobiliarias peruanas (la página es de jefe de ventas: referencia aproximada)",
+            "url": "https://pe.jooble.org/trabajo-jefe-de-ventas-inmobiliaria"
+          }
+        }
+      ],
+      "apartado": true
+    },
+    {
+      "id": "gobierno",
+      "numero": 5,
+      "nombre": "Gobierno, Calidad y Seguridad",
+      "corto": "Calidad",
+      "color": "#cdd6e6",
+      "agente": {
+        "clase": "codex",
+        "nombre": "Codex",
+        "funcion": "Hace el control final de lo delicado y de cada entrega. Solo lee.",
+        "aviso": "Control final",
+        "rol": "Auditor final",
+        "porque": "Mira con ojos de afuera.",
+        "referencia": {
+          "texto": "Auditor, BCP",
+          "url": "https://www.getonbrd.com/jobs/data-science-analytics/auditor-bcp-lima"
+        }
+      },
+      "puestos": [
+        {
+          "id": "probador",
+          "nombre": "Probador",
+          "corto": "Probador",
+          "tipo": "S",
+          "subagente": "probador-qa",
+          "funcion": "Busca errores probando el sistema como cada usuario.",
+          "porque": "Encuentra la falla antes que el cliente.",
+          "referencia": {
+            "texto": "Senior QA Automation, Globant",
+            "url": "https://career.globant.com/job/SeniorQAAutomationEngineer/79090"
+          }
+        },
+        {
+          "id": "revisor",
+          "nombre": "Revisor de órdenes",
+          "corto": "Rev. órdenes",
+          "tipo": "S",
+          "subagente": "revisor-ordenes",
+          "funcion": "Compara cada trabajo con las palabras de Diego.",
+          "porque": "Nadie inventa decisiones de Diego.",
+          "referencia": {
+            "texto": "Quality Engineering Lead, Accenture",
+            "url": "https://www.accenture.com/us-en/careers/jobdetails?id=ATCI-R1-S1926816_en"
+          }
+        },
+        {
+          "id": "revisor-cliente",
+          "nombre": "Revisor de lo que ve el cliente",
+          "corto": "Rev. cliente",
+          "tipo": "S",
+          "subagente": "revisor-ordenes-cliente",
+          "funcion": "Revisa las piezas y respuestas antes de que lleguen al cliente.",
+          "porque": "Protege la marca y a los compradores.",
+          "referencia": {
+            "texto": "Inferencia: no se encontró un puesto real que citar."
+          }
+        },
+        {
+          "id": "proteccion",
+          "nombre": "Protección de datos",
+          "corto": "Datos",
+          "tipo": "C",
+          "cubre": "Probador",
+          "funcion": "Cuida que los datos de los clientes no queden expuestos.",
+          "porque": "Se guardan datos personales de compradores.",
+          "referencia": {
+            "texto": "Cyber Security Engineer, BCP",
+            "url": "https://www.laborum.news/job/6a14cb70a4131fbb139b4d54/publication/0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2b",
+      "nombre": "Desarrollo de Negocios B2B",
+      "corto": "B2B",
+      "color": "#e58fb8",
+      "puestos": [
+        {
+          "id": "nuevos-clientes",
+          "nombre": "Responsable de nuevos clientes",
+          "corto": "Nuevos clientes",
+          "tipo": "X",
+          "funcion": "Llevará la relación con cada marca interesada, hasta que firme.",
+          "porque": "Hoy todo eso depende de Diego.",
+          "referencia": {
+            "texto": "Idea de Claude, aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "buscador",
+          "nombre": "Buscador de oportunidades",
+          "corto": "Oportunidades",
+          "tipo": "X",
+          "funcion": "Hará la lista de marcas inmobiliarias que podrían necesitar los servicios.",
+          "porque": "Sin una lista al día, los clientes llegan solo por recomendación.",
+          "referencia": {
+            "texto": "Idea de Claude, aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "propuestas",
+          "nombre": "Propuestas y presentaciones",
+          "corto": "Propuestas",
+          "tipo": "X",
+          "funcion": "Preparará la propuesta de servicio que Diego aprueba.",
+          "porque": "Cada marca necesita ver qué recibe y qué no.",
+          "referencia": {
+            "texto": "Idea de Claude, aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "contratos",
+          "nombre": "Seguimiento de contratos",
+          "corto": "Seguimiento",
+          "tipo": "X",
+          "funcion": "Avisará qué contrato está por firmarse, por vencer o por renovarse.",
+          "porque": "Un contrato olvidado se pierde o se vence.",
+          "referencia": {
+            "texto": "Propuesta aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        }
+      ],
+      "responde": "Diego, por ahora",
+      "activa": "Buscar nuevos clientes para la empresa. Todavía no tiene agente.",
+      "apartado": true,
+      "jefe": {
+        "nombre": "Jefe de B2B",
+        "tipo": "X",
+        "funcion": "Ordenará la búsqueda de nuevos clientes y repartirá el trabajo del área."
+      }
+    },
+    {
+      "id": "administracion",
+      "nombre": "Administración y Finanzas",
+      "corto": "Administración",
+      "color": "#a5c663",
+      "puestos": [
+        {
+          "id": "cobros",
+          "nombre": "Facturas y pagos",
+          "corto": "Facturas",
+          "tipo": "X",
+          "funcion": "Llevará el orden de las facturas, los cobros y los pagos de la empresa.",
+          "porque": "El contador necesita todo ordenado para declarar.",
+          "referencia": {
+            "texto": "Idea de Claude, aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "comisiones",
+          "nombre": "Comisiones de líderes y asesores",
+          "corto": "Comisiones",
+          "tipo": "X",
+          "funcion": "Llevará la cuenta de la comisión de cada líder y asesor.",
+          "porque": "Cada persona debe saber cuánto le toca y por qué.",
+          "referencia": {
+            "texto": "Propuesta aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "gastos",
+          "nombre": "Control de gastos",
+          "corto": "Gastos",
+          "tipo": "X",
+          "funcion": "Ordenará en qué se gasta y avisará lo que se sale de lo previsto.",
+          "porque": "Sin control no se sabe cuánto cuesta cada trabajo.",
+          "referencia": {
+            "texto": "Propuesta aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "contador",
+          "nombre": "Contador",
+          "corto": "Contador",
+          "tipo": "X",
+          "persona": true,
+          "funcion": "Valida el trabajo del área, factura y declara impuestos.",
+          "porque": "Es responsabilidad legal: no la firma un agente.",
+          "referencia": {
+            "texto": "Analista contable de impuestos, BCP",
+            "url": "https://empleate.upn.edu.pe/trabajar-en-banco-de-credito-del-peru-bcp/trabajos/analista-contab-impuestos-i-banco-de-credito-del-peru-lima/799464"
+          }
+        }
+      ],
+      "responde": "Diego, por ahora",
+      "activa": "Llevar las cuentas de la empresa. Todavía no tiene agente.",
+      "jefe": {
+        "nombre": "Jefe de Administración",
+        "tipo": "X",
+        "funcion": "Repartirá el trabajo del área y se lo llevará al contador para que lo valide."
+      },
+      "valida": "El contador, que es una persona."
+    },
+    {
+      "id": "legal",
+      "nombre": "Legal",
+      "corto": "Legal",
+      "color": "#e8a15a",
+      "jefe": {
+        "nombre": "Jefe de Legal",
+        "tipo": "X",
+        "funcion": "Repartirá las revisiones del área y se las llevará al abogado para que las valide."
+      },
+      "puestos": [
+        {
+          "id": "contratos",
+          "nombre": "Contratos",
+          "corto": "Contratos",
+          "tipo": "X",
+          "funcion": "Preparará y ordenará los contratos para que el abogado los revise.",
+          "porque": "Un contrato claro evita problemas después.",
+          "referencia": {
+            "texto": "Propuesta aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "publicidad",
+          "nombre": "Revisión de publicidad y promesas",
+          "corto": "Publicidad",
+          "tipo": "X",
+          "funcion": "Marcará en anuncios y textos las promesas que el abogado debe revisar.",
+          "porque": "Una promesa mal escrita puede traer un reclamo.",
+          "referencia": {
+            "texto": "Propuesta aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "datos",
+          "nombre": "Datos personales",
+          "corto": "Datos personales",
+          "tipo": "X",
+          "funcion": "Revisará cómo se piden, guardan y usan los datos de las personas.",
+          "porque": "La ley protege los datos de los compradores.",
+          "referencia": {
+            "texto": "Propuesta aceptada por Diego el 24/12. No se tomó de un aviso real."
+          }
+        },
+        {
+          "id": "abogado",
+          "nombre": "Abogado",
+          "corto": "Abogado",
+          "tipo": "X",
+          "persona": true,
+          "funcion": "Valida el trabajo del área y revisa los contratos.",
+          "porque": "Es responsabilidad legal: no la firma un agente.",
+          "referencia": {
+            "texto": "Inferencia: no se encontró un puesto real que citar."
+          }
+        }
+      ],
+      "responde": "Diego, por ahora",
+      "valida": "El abogado, que es una persona.",
+      "activa": "Cuidar contratos, publicidad y datos personales. Todavía no tiene agente."
+    }
+  ]
+}

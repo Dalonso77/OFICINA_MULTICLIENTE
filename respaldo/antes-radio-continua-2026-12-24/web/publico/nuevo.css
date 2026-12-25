@@ -1,0 +1,54 @@
+/* Diseño de la oficina de la empresa. Se suma a estilos.css. */
+:root { --fondo: #070c1f; --panel: #0d1530; --panel2: #18234a; --borde: #2a3a70; --texto: #f0f5ff; --suave: #b0bedf; }
+.zona-principal { background: radial-gradient(ellipse at 50% 0, #1c2a6b 0, #0c1436 45%, #070c1f 100%); }
+.barra { border-bottom-color: #3f6bff66; }
+.rotulo { position: absolute; transform: translate(-50%, -100%); display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 4px 11px 5px; border-radius: 8px; background: #0a1230e8; border: 1.5px solid var(--a); color: #fff; line-height: 1.2; text-align: center; white-space: nowrap; box-shadow: 0 0 14px color-mix(in srgb, var(--a) 45%, transparent); }
+.rotulo strong { font-size: 14px; font-weight: 700; } .rotulo small { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #d3def7; } .rotulo i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); }
+.rotulo.bajo { transform: translate(-50%, 0); } .rotulo.hueco { border-style: dashed; }
+button.rotulo:hover, .rotulo.activo { background: color-mix(in srgb, var(--a) 32%, #0a1230); }
+.rotulo.cliente { flex-direction: row; gap: 10px; padding: 4px 5px 4px 12px; } .rotulo.cliente .entrar { background: var(--a); color: #231700; padding: 3px 11px; border-radius: 6px; font-weight: 700; font-size: 13px; margin: 0; }
+.rotulo.cartel { white-space: normal; width: max-content; max-width: 204px; padding: 8px 14px; font-size: 17px; font-weight: 800; text-wrap: balance; background: var(--a); color: #101733; border: 0; box-shadow: 0 0 0 4px color-mix(in srgb, var(--a) 35%, transparent), 0 0 34px var(--a); }
+.mini.zona.juegos { transform: translate(-50%, 5px); }
+/* En pantallas chicas el letrero del área ya dice «espera a Diego»: queda solo la señal; el nombre sale al pasar el mouse. */
+@media (max-width: 1440px), (max-height: 720px) { .lienzo:not(.cerca) .persona.pendiente:not(:hover) .nombre { display: none; } .lienzo:not(.cerca) .persona.pendiente:not(:hover) .senal { transform: translate(var(--m), 26px); } }
+@media (max-width: 1440px), (max-height: 720px) { .rotulo { padding: 2px 8px 3px; } .rotulo strong { font-size: 12.5px; } .rotulo small, .rotulo em { font-size: 11px; } .rotulo.cartel { font-size: 13px; max-width: 146px; padding: 5px 9px; } .rotulo.cliente { padding: 2px 3px 2px 8px; gap: 7px; } .rotulo.cliente .entrar { font-size: 12px; padding: 1px 8px; } .mini.zona { font-size: 12px; padding: 1px 8px; } }
+@media (max-width: 1100px) { .rotulo { padding: 2px 7px 3px; } .rotulo strong { font-size: 12px; } .rotulo small { display: none; } .rotulo.cartel { font-size: 12px; max-width: 124px; padding: 4px 8px; } .rotulo.cliente { gap: 5px; padding: 2px 3px 2px 6px; } .rotulo.cliente .entrar { font-size: 11px; padding: 1px 5px; } }
+.escena > svg { overflow: visible; }
+@keyframes flotar { 50% { transform: translateY(-9px); } }
+.flotar { animation: flotar 5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .flotar { animation: none; } }
+.rotulo.bajo.lado { transform: translate(-14%, 0); }
+@media (max-width: 1100px) { .mini.zona { font-size: 11px; padding: 0 5px; } .rotulo.bajo.lado { transform: translate(8%, 0); } }
+.rotulo em { font-style: normal; font-size: 12px; font-weight: 600; color: #ffd98a; }
+@media (max-width: 1100px) { .rotulo em { font-size: 10.5px; } }
+/* Esquema: las ocho áreas en una sola fila. */
+@media (min-width: 1500px) { .ramas.con-vacias { grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 6px; } .ramas.con-vacias .rama { padding-left: 6px; padding-right: 6px; } .ramas.con-vacias .rama h2 { font-size: 14px; } .ramas.con-vacias .nodo { font-size: 13px; padding-left: 9px; padding-right: 6px; } .ramas.con-vacias .hijos { padding-left: 5px; } .ramas.con-vacias .hijos .nodo { padding-left: 6px; padding-right: 3px; } .ramas.con-vacias .nodo strong { font-size: 13px; } }
+
+/* Conversación: lo último que se dijo queda en la caja, para leerlo con calma. */
+.ultima-charla { list-style: none; margin: 0; padding: 8px 10px; max-height: 176px; overflow-y: auto; display: grid; gap: 6px; font-size: 13.5px; line-height: 1.35; background: #131f45; border-radius: 9px; }
+.ultima-charla b { color: #ffd98a; }
+.caja-oficina .pensando { color: #ffd98a; animation: late 1.2s ease-in-out infinite alternate; }
+@keyframes late { from { opacity: .55; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .caja-oficina .pensando { animation: none; } }
+
+/* Radio del café. YouTube pide que su video se vea y mida al menos 200 × 200. */
+.aparato-radio { cursor: pointer; } .aparato-radio:hover { filter: brightness(1.18); }
+.aparato-radio .dial { fill: #5b3a34; } .aparato-radio .notas { display: none; }
+.con-radio .aparato-radio .dial { fill: #8ff0b4; } .suena-radio .aparato-radio .notas { display: block; }
+.suena-radio .bocina { animation: bocina .5s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+.nota-musical { animation: nota-musical 2.1s ease-out infinite; opacity: 0; }
+@keyframes bocina { to { transform: scale(1.5); } }
+@keyframes nota-musical { 0% { opacity: 0; transform: translateY(6px); } 25% { opacity: 1; } 100% { opacity: 0; transform: translate(8px, -46px); } }
+@media (prefers-reduced-motion: reduce) { .nota-musical { opacity: 1; } }
+.mini.boton-radio { transform: translate(-100%, 0); font: inherit; font-size: 13px; color: #ffe3d8; background: #121b3ae8; border: 0; border-left: 3px solid #e0634d; border-radius: 6px; padding: 2px 9px; cursor: pointer; } .boton-radio:hover, .boton-radio.prendida { background: #5a2b25; }
+.radio { flex: none; display: grid; gap: 7px; padding: 10px 14px; border-top: 3px solid #e0634d; background: var(--fondo); }
+.radio header { display: flex; align-items: center; gap: 10px; } .radio header b { margin-right: auto; }
+.radio header .boton { padding: 4px 12px; }
+.radio iframe { display: block; width: 100%; height: 200px; border: 0; border-radius: 8px; background: #000; }
+.radio p { margin: 0; font-size: 13.5px; line-height: 1.35; } .radio .suena { color: #d3def7; overflow-wrap: anywhere; } .radio .malo { color: #ffb4a6; }
+.radio .volumen { display: flex; align-items: center; gap: 10px; font-size: 13.5px; } .radio .volumen input { flex: 1; min-width: 0; accent-color: #f08a6c; }
+.radio form { display: grid; gap: 6px; font-size: 13.5px; } .radio form div { display: flex; gap: 7px; }
+.radio form input { flex: 1; min-width: 0; font: inherit; color: inherit; background: var(--panel2); border: 1px solid #5b6d7c; border-radius: 10px; padding: 8px 10px; }
+aside.con-radio > .detalle { flex-basis: 20%; min-height: 120px; } aside.con-radio .ultima-charla { max-height: 96px; }
+aside.con-radio { overflow-y: auto; }
+.principal:fullscreen { background: var(--fondo); }
